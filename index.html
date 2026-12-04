@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberShield | Account Protection</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #071426;
+    color: white;
+}
+
+header {
+    background: #0c203b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00c8ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #00c8ff;
+}
+
+.hero p {
+    color: #b8c7d9;
+    line-height: 1.7;
+}
+
+button {
+    background: #00aaff;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0077cc;
+}
+
+section {
+    padding: 30px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #102944;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #1b456b;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #00c8ff;
+}
+
+.card p {
+    color: #c4d2e2;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 7px;
+    border: none;
+}
+
+#result {
+    margin-top: 15px;
+    color: #00e6a0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0c203b;
+    color: #aabbd0;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🛡️ CYBERSHIELD</div>
+</header>
+
+<div class="hero">
+    <h1>Protect Your <span>Digital World</span></h1>
+
+    <p>
+        Your online security matters.
+        Protect your social media accounts from scams,
+        suspicious links and unauthorized access.
+    </p>
+
+    <button onclick="document.getElementById('dashboard').scrollIntoView({behavior:'smooth'})">
+        Get Protected
+    </button>
+</div>
+
+<section id="dashboard">
+    <h2>Security Dashboard</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>📘 Facebook</h3>
+            <p>Learn how to secure your Facebook account and recognize suspicious activity.</p>
+            <button onclick="showGuide('facebook')">Protect Account</button>
+        </div>
+
+        <div class="card">
+            <h3>🟢 WhatsApp</h3>
+            <p>Learn about two-step verification and how to prevent account theft.</p>
+            <button onclick="showGuide('whatsapp')">Protect Account</button>
+        </div>
+
+        <div class="card">
+            <h3>📸 Instagram</h3>
+            <p>Improve your Instagram security and protect your personal information.</p>
+            <button onclick="showGuide('instagram')">Protect Account</button>
+        </div>
+
+        <div class="card">
+            <h3>🎵 TikTok</h3>
+            <p>Secure your TikTok account and learn about privacy settings.</p>
+            <button onclick="showGuide('tiktok')">Protect Account</button>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Password Safety Checker</h2>
+
+    <div class="card" style="max-width:500px;margin:auto;">
+        <p>Check the strength of a sample password.</p>
+
+        <input type="password" id="password"
+        placeholder="Enter a sample password">
+
+        <button onclick="checkPassword()">Check Password</button>
+
+        <p id="result"></p>
+
+        <p style="font-size:12px;margin-top:12px;">
+            Never enter your actual social media password here.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Security Tips</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>🔐 Strong Passwords</h3>
+            <p>Use unique passwords for different accounts.</p>
+        </div>
+
+        <div class="card">
+            <h3>📲 Two-Step Verification</h3>
+            <p>Enable two-step verification wherever available.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚠️ Avoid Scams</h3>
+            <p>Never open suspicious links or share verification codes.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔎 Check Logins</h3>
+            <p>Review logged-in devices and remove unfamiliar sessions.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Account Recovery</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Facebook</h3>
+            <a href="https://www.facebook.com/hacked" target="_blank">Official Recovery</a>
+        </div>
+
+        <div class="card">
+            <h3>WhatsApp</h3>
+            <a href="https://faq.whatsapp.com/" target="_blank">Official Help Centre</a>
+        </div>
+
+        <div class="card">
+            <h3>Instagram</h3>
+            <a href="https://www.instagram.com/hacked/" target="_blank">Official Recovery</a>
+        </div>
+
+        <div class="card">
+            <h3>TikTok</h3>
+            <a href="https://support.tiktok.com/" target="_blank">Official Help Centre</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 CYBERSHIELD</p>
+    <p>Your Security. Your Privacy. Your Protection.</p>
+</footer>
+
+<script>
+
+function showGuide(platform) {
+
+    const guides = {
+        facebook: "Enable two-factor authentication, review login sessions and use a unique password.",
+        whatsapp: "Enable two-step verification and never share your six-digit registration code.",
+        instagram: "Enable two-factor authentication and check your login activity.",
+        tiktok: "Enable two-step verification and review your trusted devices."
+    };
+
+    alert(guides[platform]);
+}
+
+function checkPassword() {
+
+    let password = document.getElementById("password").value;
+    let result = document.getElementById("result");
+
+    if
